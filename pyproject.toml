@@ -1,0 +1,10 @@
+[project]
+name = "agent-plan-review-comment-collector-20260709"
+version = "0.1.0"
+description = "Collects structured review comments from AI agent plan files and turns them into a concise action report."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[project.scripts]
+agent-plan-review-comment-collector-20260709 = "src.agent_plan_review_comment_collector_20260709:main"
